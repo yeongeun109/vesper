@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VESPER HOST</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="logo">VESPER</div>
+  <div class="tag">HOST</div>
+
+  <section id="login" class="card">
+    <h2>호스트 로그인</h2>
+    <label>이메일</label><input id="em" type="email" autocomplete="username">
+    <label>비밀번호</label><input id="pw" type="password" autocomplete="current-password">
+    <div class="err" id="loginErr"></div>
+    <button id="loginBtn">로그인</button>
+  </section>
+
+  <section id="panel" class="hidden">
+    <div class="card">
+      <h2>현재 순서</h2>
+      <div id="now" class="sub" style="font-size:18px;color:#f3ece0"></div>
+      <div style="display:flex;gap:10px">
+        <button class="ghost" id="prev">◀ 이전</button>
+        <button id="next">다음 ▶</button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>하트 결과 공개</h2>
+      <div id="revealState" class="sub"></div>
+      <button id="toggleReveal">공개하기</button>
+    </div>
+    <div class="card">
+      <h2>참가자 <span id="total" class="sub"></span></h2>
+      <div id="people"></div>
+    </div>
+  </section>
+</div>
+<script type="module" src="js/host.js"></script>
+</body>
+</html>
